@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.local
+
+# Data files (add your documents to data/ but don't commit large files)
+data/*
+!data/.gitkeep
+
+# Evaluation outputs
+results/
+*.json
+!config/*.yaml
+!eval_dataset.json
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,11 @@
+# Core dependencies
+llama-index-core>=0.12.0
+llama-index-llms-openai>=0.3.0
+llama-index-embeddings-openai>=0.3.0
+llama-index-readers-file>=0.4.0
+
+# Configuration
+pyyaml>=6.0
+
+# Optional: for DataFrame-based analysis
+pandas>=2.0.0

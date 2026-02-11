@@ -1,0 +1,31 @@
+# Evaluation Pipeline Configuration
+# -----------------------------------
+# Override any setting via CLI flags or by creating a custom YAML config.
+
+# Data settings
+data_dir: ./data
+chunk_size: 512
+
+# LLM settings
+judge_model: gpt-4o        # Model used for evaluation judgments (use a strong model)
+query_model: gpt-4o-mini   # Model used for the RAG query engine
+
+# Evaluation metrics
+# Available: faithfulness, relevancy, correctness
+metrics:
+  - faithfulness
+  - relevancy
+
+# Dataset generation
+num_questions: 3            # Questions generated per document chunk
+
+# Runner settings
+workers: 2                  # Concurrent evaluation workers (increase for speed, decrease for rate limits)
+
+# Correctness settings
+correctness_threshold: 4.0  # Score threshold on 1-5 scale for passing
+
+# Output
+output: null                # Set to a path (e.g., results/report.json) to save results
+save_dataset: null          # Set to a path to save the generated evaluation dataset
+show_failures: false        # Show failing query details in console report
